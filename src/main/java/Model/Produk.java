@@ -8,10 +8,12 @@ public class Produk {
     private String namaKategori; // untuk tampil di tabel
     private int harga;
     private int stok;
+    private String fotoProduk; // path file foto
 
     public Produk() {}
 
-    public Produk(int id, String kode, String nama, int id_kategori, String namaKategori, int harga, int stok) {
+    public Produk(int id, String kode, String nama, int id_kategori, String namaKategori,
+                  int harga, int stok, String fotoProduk) {
         this.id = id;
         this.kode = kode;
         this.nama = nama;
@@ -19,6 +21,7 @@ public class Produk {
         this.namaKategori = namaKategori;
         this.harga = harga;
         this.stok = stok;
+        this.fotoProduk = fotoProduk;
     }
 
     // GETTER
@@ -29,6 +32,7 @@ public class Produk {
     public String getNamaKategori() { return namaKategori; }
     public int getHarga() { return harga; }
     public int getStok() { return stok; }
+    public String getFotoProduk() { return fotoProduk; }
 
     // SETTER
     public void setId(int id) { this.id = id; }
@@ -38,4 +42,5 @@ public class Produk {
     public void setNamaKategori(String namaKategori) { this.namaKategori = namaKategori; }
     public void setHarga(int harga) { this.harga = harga; }
     public void setStok(int stok) { this.stok = stok; }
+    public void setFotoProduk(String fotoProduk) { this.fotoProduk = fotoProduk; }
 }
