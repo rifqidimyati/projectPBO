@@ -17,8 +17,10 @@
                <children>
                   <Button fx:id="btnDataBarang" mnemonicParsing="false" onAction="#btnDataBarang" prefHeight="25.0" prefWidth="113.0" text="Data Barang" />
                   <Button fx:id="btnDataJenis" mnemonicParsing="false" onAction="#btnDataJenis" prefHeight="25.0" prefWidth="113.0" text="Data Jenis" />
+                  <Button fx:id="btnRiwayat" mnemonicParsing="false" onAction="#btnRiwayat" prefHeight="25.0" prefWidth="113.0" text="Data Riwayat" />
                </children>
             </VBox>
+            <Button fx:id="btnLogout" layoutX="9.0" layoutY="369.0" mnemonicParsing="false" onAction="#btnLogout" prefHeight="25.0" prefWidth="113.0" text="Logout" />
          </children>
       </AnchorPane>
       <Label layoutX="164.0" layoutY="46.0" text="Nama" />

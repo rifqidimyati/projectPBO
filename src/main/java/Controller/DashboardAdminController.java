@@ -42,7 +42,7 @@ public class DashboardAdminController implements Initializable {
 
     @FXML private Button btnDataBarang;
     @FXML private Button btnDataJenis;
-    @FXML private TextField txtKode;
+    private TextField txtKode;
     @FXML private TextField txtNama;
     @FXML private TextField txtHarga;
     @FXML private TextField txtStok;
@@ -68,6 +68,12 @@ public class DashboardAdminController implements Initializable {
     // Folder penyimpanan foto (otomatis dibuat di root project)
     private static final String FOLDER_FOTO = "foto_produk";
     private String pathFotoTerpilih; // path foto yang sedang dipilih user
+    @FXML
+    private Button btnRiwayat;
+    @FXML
+    private ComboBox<?> cmbKode;
+    @FXML
+    private Button Logout;
 
     @Override
     public void initialize(URL url, ResourceBundle rb) {
@@ -398,4 +404,26 @@ public class DashboardAdminController implements Initializable {
         int i = fileName.lastIndexOf('.');
         return (i > 0) ? fileName.substring(i + 1) : "png";
     }
+
+    @FXML
+    private void btnRiwayat(ActionEvent event) {
+        loadScene("src/main/java/View/Riwayat.fxml", event);
+    }
+
+    @FXML
+private void Logout(ActionEvent event) {
+    // 1. Tampilkan konfirmasi pop-up biar tidak sengaja kepencet
+    Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+    alert.setTitle("Konfirmasi Logout");
+    alert.setHeaderText(null);
+    alert.setContentText("Apakah Anda yakin ingin keluar dari sistem?");
+
+    // 2. Jika user menekan tombol OK, jalankan proses logout
+    alert.showAndWait().ifPresent(response -> {
+        if (response == ButtonType.OK) {
+            // Arahkan kembali ke file login kamu
+            loadScene("src/main/java/View/Login.fxml", event);
+        }
+    });
+}
 }

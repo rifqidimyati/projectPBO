@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.RiwayatController">
+    <children>
+      <AnchorPane prefHeight="400.0" prefWidth="130.0" style="-fx-background-color: #808080;">
+         <children>
+            <Label layoutX="51.0" layoutY="23.0" text="Admin" />
+            <VBox layoutX="15.0" layoutY="50.0" prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <Button fx:id="btnDataBarang" mnemonicParsing="false" onAction="#btnDataBarang" prefHeight="25.0" prefWidth="113.0" text="Data Barang" />
+                  <Button fx:id="btnDataJenis" mnemonicParsing="false" onAction="#btnDataJenis" prefHeight="25.0" prefWidth="113.0" text="Data Jenis" />
+                  <Button fx:id="btnRiwayat" mnemonicParsing="false" onAction="#btnRiwayat" prefHeight="25.0" prefWidth="113.0" text="Riwayat" />
+               </children>
+            </VBox>
+            <Button fx:id="btnLogout" layoutX="8.0" layoutY="373.0" mnemonicParsing="false" onAction="#btnLogout" prefHeight="25.0" prefWidth="113.0" text="Logout" />
+         </children>
+      </AnchorPane>
+      <TableView fx:id="tblProduk" layoutX="130.0" layoutY="146.0" prefHeight="181.0" prefWidth="459.0">
+        <columns>
+          <TableColumn fx:id="thNama" prefWidth="76.6666259765625" text="ID Transaksi" />
+            <TableColumn fx:id="thNama1" prefWidth="76.6666259765625" text="Tanggal" />
+            <TableColumn fx:id="thNama11" prefWidth="76.6666259765625" text="Total" />
+            <TableColumn fx:id="thNama111" prefWidth="129.99993896484375" text="Uang Pembeli" />
+            <TableColumn fx:id="thNama1111" prefWidth="98.66677856445312" text="Detail" />
+        </columns>
+      </TableView>
+      <Text layoutX="232.0" layoutY="88.0" strokeType="OUTSIDE" strokeWidth="0.0" text="RIWAYAT  TRANSAKSI">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>
